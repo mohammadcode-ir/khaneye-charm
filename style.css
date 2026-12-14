@@ -10,6 +10,10 @@ header, .zire-header, .zire-main, .normal1 {
     color: white;
 }
 
+.zire-main{
+    border-radius: 20px;
+}
+
 header{
     padding: 20px;
 }
@@ -36,7 +40,21 @@ header nav a:hover{
 
 }
 
+.matne-abi{
+    text-decoration: none;
+    background-color: rgb(48, 111, 141);
+    color: white;
+    padding: 7px;
+    border-radius: 10px;
+}
 
+.moshahede{
+    text-decoration: none;
+    background-color: rgb(48, 111, 141);
+    color: white;
+    padding: 7px;
+    border-radius: 10px;
+}
 
 
 
